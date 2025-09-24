@@ -7,12 +7,69 @@
     <link rel="stylesheet" href="/css/styles.css" />
   </head>
   <body>
+    <header class="menuband" role="banner">
+      <!-- Brand / Profil -->
+      <a class="brand" href="/" aria-label="Zur Startseite">
+        <span class="avatar" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=256&q=60"
+            alt="Profilbild"
+          />
+        </span>
+        <span class="text">
+          <span class="name">Dein Name</span>
+          <span class="role">Frontend Entwickler</span>
+        </span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="primary" role="navigation" aria-label="Hauptnavigation">
+        <a class="nav-link" href="#about">Über mich</a>
+        <a class="nav-link" href="#work">Projekte</a>
+        <a class="nav-link" href="#contact">Kontakt</a>
+      </nav>
+
+      <!-- Aktionen -->
+      <div class="actions">
+        <a class="nav-link" href="mailto:mail@beispiel.de">Mail</a>
+        <a
+          class="icon-btn"
+          href="https://github.com/dein-nutzername"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-9 0C4.27.65 3.09 1 3.09 1A5.07 5.07 0 0 0 3 4.77c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8.5 19.13V23"
+            ></path>
+          </svg>
+        </a>
+      </div>
+    </header>
+
     <main>
       <h1>My visit card</h1>
       <p>Name: John Doe</p>
       <p>Occupation: Web Developer</p>
       <hr />
       <p>Email:</p>
+
+      <div class="box">
+        <p>Schnee</p>
+        <p>Fee</p>
+        <p>Klee</p>
+      </div>
     </main>
   </body>
 </html>
